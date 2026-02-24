@@ -10,6 +10,7 @@ import Skills from "@/components/containers/skills/Skills";
 import Working from "@/components/containers/working/Working";
 import Experience from "@/components/containers/experience/Experience";
 import Portfolio from "@/components/containers/portfolio/Portfolio";
+import Testimonials from "@/components/containers/testimonials/Testimonials";
 import Faq from "@/components/containers/faq/Faq";
 import Footer from "@/components/containers/footer/Footer";
 import Contact from "@/components/containers/contact/Contact";
@@ -60,11 +61,8 @@ export default function Home() {
         <section id="portfolio" className={`${classSection}`}>
           <Portfolio />
         </section>
-        <section
-          id="testimonials"
-          className={`${classSection} h-100 border border-white`}
-        >
-          testimonials
+        <section id="testimonials" className={`${classSection}`}>
+          <Testimonials />
         </section>
         <section id="faq" className={`${classSection}`}>
           <Faq />
